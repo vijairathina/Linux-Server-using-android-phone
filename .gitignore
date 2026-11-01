@@ -1,0 +1,27 @@
+﻿# Logs and temp files
+*.log
+*.tmp
+*.bak
+battery.json
+battery.json.tmp
+
+# Credentials & sensitive files
+CREDENTIALS.md
+*.key
+*.pem
+id_rsa
+id_ed25519
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python virtual environment & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ha-venv/
+esphome-venv/
